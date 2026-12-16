@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/barrierListFragment"
+        android:icon="@drawable/ic_nav_home"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/alertFragment"
+        android:icon="@drawable/ic_nav_alert"
+        android:title="Alert" />
+    <item
+        android:id="@+id/detailFragment"
+        android:icon="@drawable/ic_nav_evac"
+        android:title="Evakuasi" />
+    <item
+        android:id="@+id/aboutFragment"
+        android:icon="@drawable/ic_nav_about"
+        android:title="Profil" />
+</menu>

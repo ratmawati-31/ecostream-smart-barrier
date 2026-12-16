@@ -1,0 +1,51 @@
+<resources>
+    <!-- Base palette (retained) -->
+    <color name="teal_200">#5EEAD4</color>
+    <color name="teal_700">#0D9488</color>
+    <color name="teal_900">#1E3A5F</color>
+    <color name="navy_900">#1E3A5F</color>
+    <color name="green_500">#10B981</color>
+    <color name="amber_500">#F59E0B</color>
+    <color name="red_500">#EF4444</color>
+    <color name="slate_50">#F8FAFC</color>
+    <color name="slate_100">#F1F5F9</color>
+    <color name="slate_200">#E2E8F0</color>
+    <color name="slate_300">#CBD5E1</color>
+    <color name="slate_400">#94A3B8</color>
+    <color name="slate_500">#64748B</color>
+    <color name="slate_600">#475569</color>
+    <color name="slate_700">#334155</color>
+    <color name="slate_800">#1E293B</color>
+    <color name="slate_900">#0F172A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Eco semantic tokens (light) -->
+    <color name="eco_background">#F8FAFC</color>
+    <color name="eco_surface">#FFFFFF</color>
+    <color name="eco_surface_variant">#F1F5F9</color>
+    <color name="eco_border">#E2E8F0</color>
+    <color name="eco_on_surface">#0F172A</color>
+    <color name="eco_on_surface_secondary">#64748B</color>
+    <color name="eco_heading">#1E3A5F</color>
+    <color name="eco_primary">#0D9488</color>
+    <color name="eco_primary_light">#0D9488</color>
+    <color name="eco_link">#0F766E</color>
+    <color name="eco_navy">#1E3A5F</color>
+    <color name="eco_panel_dark">#0F172A</color>
+    <color name="eco_panel_on">#CBD5E1</color>
+    <color name="eco_alert_accent">#FCA5A5</color>
+    <color name="eco_panel_accent">#99F6E4</color>
+    <color name="eco_status_normal">#10B981</color>
+    <color name="eco_status_warning">#F59E0B</color>
+    <color name="eco_status_critical">#EF4444</color>
+    <color name="eco_success_container">#D1FAE5</color>
+    <color name="eco_on_success_container">#065F46</color>
+    <color name="eco_success_text">#047857</color>
+    <color name="eco_warning_container">#FEF3C7</color>
+    <color name="eco_on_warning_container">#92400E</color>
+    <color name="eco_error_container">#FEE2E2</color>
+    <color name="eco_on_error_container">#B91C1C</color>
+    <color name="eco_primary_container">#F0FDFA</color>
+    <color name="eco_primary_border">#99F6E4</color>
+</resources>

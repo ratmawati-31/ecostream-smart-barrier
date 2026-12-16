@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/barrierListFragment">
+
+    <fragment
+        android:id="@+id/barrierListFragment"
+        android:name="id.polbeng.ecostream.ui.barrier.BarrierListFragment"
+        android:label="Beranda Petugas"
+        tools:layout="@layout/fragment_barrier_list">
+        <action
+            android:id="@+id/actionBarrierListToDetail"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/alertFragment"
+        android:name="id.polbeng.ecostream.ui.alert.AlertFragment"
+        android:label="Peringatan Darurat"
+        tools:layout="@layout/fragment_alerts" />
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="id.polbeng.ecostream.ui.barrier.DetailFragment"
+        android:label="Detail Unit &amp; Evakuasi"
+        tools:layout="@layout/fragment_detail">
+        <argument
+            android:name="deviceId"
+            android:defaultValue="ECOSTREAM-NODE-01"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="id.polbeng.ecostream.ui.about.AboutFragment"
+        android:label="Tentang Developer"
+        tools:layout="@layout/fragment_about" />
+</navigation>
